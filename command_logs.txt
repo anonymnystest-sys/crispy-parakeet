@@ -1,0 +1,7 @@
+[2026-04-09T18:15:25.701Z] Command: /ban-user | User: fourterms2 (642013580971081729) | Guild: 1428403915862577246 | Banned user: racoonmcolon3
+[2026-04-09T18:15:59.603Z] Command: /appeal | User: racoonmcolon3 (1439553795196584079) | Guild: 1428403915862577246 | Created appeal ticket
+[2026-04-09T18:16:23.716Z] Command: /appeal | User: racoonmcolon3 (1439553795196584079) | Guild: 1428403915862577246 | Created appeal ticket
+[2026-04-09T18:19:14.994Z] Command: /backup-create | User: fourterms2 (642013580971081729) | Guild: 1428403915862577246 | Backup ID: 1491865069544280064
+[2026-04-09T18:30:18.318Z] Command: /ban-user | User: theoneandonlymr.racoon (1085810597473554483) | Guild: 1428403915862577246 | Banned user: jacobxny
+[2026-04-09T18:31:17.060Z] Command: /purge | User: theoneandonlymr.racoon (1085810597473554483) | Guild: 1428403915862577246 | Deleted 42 messages
+[2026-04-09T18:40:47.764Z] Command: /purge | User: theoneandonlymr.racoon (1085810597473554483) | Guild: 1428403915862577246 | Deleted 10 messages

@@ -1,0 +1,33 @@
+discord:
+  token: ${DISCORD_TOKEN}
+channels:
+  welcome: '1462434594296172544'
+  verify: '1450142757954916495'
+  ticket: '1428462882194067637'
+  ticket_category: '1479595020662210560'
+  banned: '1472328985160581151'
+  mod_ticket: '1479593797255168224'
+roles:
+  verified: '1428404834381594735'
+  banned: '1462437318282449149'
+  ticket_helper: '1442163309439615217'
+  admin: '1428459605649916005'
+  owner: '1428404694211891351'
+messages:
+  welcome: Welcome to the server, {user}!
+  rules: |
+    **Server Rules:**
+    1. Be respectful to everyone
+    2. No spam or advertising
+    3. Follow Discord ToS
+    4. Have fun!
+
+    React with ✅ to verify and gain access to the server.
+webui:
+  port: ${PORT}
+  username: ${WEBUI_USERNAME}
+  password: ${WEBUI_PASSWORD}
+blocked_words:
+  - fag
+  - faggot
+  - f4ggot

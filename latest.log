@@ -1,0 +1,16 @@
+[2026-04-15 14:09:18] [INFO] 🚀 Starting Discord bot...
+[2026-04-15 14:09:18] [INFO] 📋 Hardcoded rules are active
+[2026-04-15 14:09:18] [INFO] 🔐 All slash commands require Administrator permission
+[2026-04-15 14:09:19] [INFO] ✅ Web UI running on http://localhost:8080
+[2026-04-15 14:09:19] [INFO]    Username: admin
+[2026-04-15 14:09:19] [INFO]    Password: FD7CN5FH
+[2026-04-15 14:09:19] [INFO] Bot is online as Term bot#0362
+[2026-04-15 14:09:19] [INFO] Registering slash commands...
+[2026-04-15 14:09:19] [ERROR] (node:13816) DeprecationWarning: The ready event has been renamed to clientReady to distinguish it from the gateway READY event and will only emit under that name in v15. Please use clientReady instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[2026-04-15 14:09:20] [INFO] Slash commands registered!
+[2026-04-15 14:09:20] [INFO] Command logging enabled - logs saved to command_logs.txt
+[2026-04-15 14:09:20] [INFO] Auto-setting up verify and ticket messages...
+[2026-04-15 14:09:22] [INFO] Verify message setup in channel: verify
+[2026-04-15 14:09:23] [INFO] ✅ Ticket panel setup in channel: ticket
+[2026-04-15 14:09:24] [INFO] ✅ Mod ticket panel setup in channel: mod-ticket

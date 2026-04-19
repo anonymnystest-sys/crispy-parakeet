@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Discord Bot Admin Panel</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1>🤖 Discord Bot Admin Panel</h1>
+        <a href="/logout" class="logout-btn">Logout</a>
+    </div>
+    
+    <div class="container">
+        <div id="successMessage" class="success-message"></div>
+        
+        <div class="card">
+            <h2>🚫 Blocked Words Management</h2>
+            
+            <div class="word-list" id="wordList">
+                <div class="empty-state">Loading...</div>
+            </div>
+            
+            <form class="add-word-form" id="addWordForm">
+                <input type="text" id="newWord" placeholder="Enter a word to block..." required>
+                <button type="submit">Add Word</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="/app.js"></script>
+</body>
+</html>
